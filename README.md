@@ -1,21 +1,65 @@
 # 이영찬 · JimProKing
 
-**공공 전산 실무를 하면서, 보안을 손으로 정리하고 코드로 다시 만들어 보는 사람입니다.**
+### 만들어서 팔아 봤고, 뚫려 봤고, 그래서 지키는 쪽으로 온 개발자입니다.
 
-화학공학 → 공정 엔지니어 → 1인 앱 사업(Flutter 앱 10여 개 출시) → 국가기관 전산직.  
-출시한 앱이 해킹 피해를 입은 뒤로 보안을 본격적으로 공부하기 시작했고, 정보보안기사를 취득했습니다.
+혼자 앱 10여 개를 기획해 App Store와 Google Play에 출시했고, 그 앱이 해킹 피해를 입은 것을 계기로 보안으로 방향을 틀었습니다.
+지금은 국가기관 전산 실무를 하면서, 공부한 것을 **취약 랩 · 탐지 도구 · 실습 교재**로 만들어 공개합니다.
 
-| 지금 | 자격 | 관심 분야 |
+| 지금 | 자격 | 집중 분야 |
 | --- | --- | --- |
 | 국가기관 전산 (요구분석 · 유지보수 · 테스트) | 정보보안기사 · 정보처리기사 | 웹/API 취약점 → 탐지 · 컨테이너 · 인프라 보안 |
 
+**이 프로필에서 확인할 수 있는 것**
+
+- **공격과 방어를 둘 다 만듭니다.** 일부러 취약하게 만든 게시판을 배포해 직접 뚫고, 여러 로그를 엮어 공격 흐름을 재구성하는 탐지 엔진도 만들었습니다.
+- **끝까지 만들어 내놓습니다.** 스토어에 출시한 앱 10여 개, 지금 접속할 수 있는 웹 서비스 6개. 아래 표의 Live 링크로 바로 확인할 수 있습니다.
+- **이해한 것을 남이 따라 할 수 있게 만듭니다.** 손필기 원본, 단계별 write-up, 그리고 종이와 펜만으로 암호를 계산해 보는 17부작 실습 교재.
+- **다른 분야에서 건너왔습니다.** 화학공학 → 공정 엔지니어 → 1인 사업 → 공공 전산. 사용자, 운영자, 개발자의 자리를 모두 거쳤습니다.
+
 ---
 
-## 이 프로필 읽는 법
+## 대표 작업
 
-저장소는 세 층으로 되어 있습니다.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/JimProKing/aegis-cortex">aegis-cortex</a></b> · 탐지 엔진<br>
+      <sub>인증 · 방화벽 · 프록시 · DNS · EDR 로그를 상관분석해 킬체인을 재구성하고 MITRE ATT&CK에 매핑합니다. IOC 매칭과 분석가용 리포트까지.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/JimProKing/webhacking-bible-lab">webhacking-bible-lab</a></b> · 취약 랩 · <a href="https://web-production-debfb.up.railway.app/">Live</a><br>
+      <sub>《웹 해킹 바이블》 문제 01–20을 실제로 공격해 볼 수 있게 만든 의도적 취약 게시판. SQLi · XSS · IDOR · 파일 업로드 · Command Injection.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="#종이와-펜으로-하는-암호학-17부작">종이와 펜으로 하는 암호학</a></b> · 실습 교재 17부작<br>
+      <sub>《리얼월드 암호학》의 해시 · MAC · 블록 암호 · RSA · 서명 · TLS · 영지식 증명을 8비트로 줄여 손으로 계산합니다. 모듈마다 설명서, 자동 채점 실습지, 검산 노트북.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/JimProKing/optical-qr-transfer">optical-qr-transfer</a></b> · 망분리 실험<br>
+      <sub>네트워크 없이 화면의 QR과 카메라만으로 파일을 보냅니다. 에어갭 환경에서 데이터가 어떻게 빠져나갈 수 있는지를 직접 만들어 확인한 도구.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/JimProKing/subtitle-voice">subtitle-voice</a></b> · 접근성 웹앱<br>
+      <sub>극장의 한글 자막을 카메라로 읽어 음성으로 들려줍니다. 영상은 기기 밖으로 나가지 않도록 설계했습니다.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/JimProKing/AI-Study">AI-Study</a></b> · 딥러닝 완독 기록<br>
+      <sub>《케라스 창시자에게 배우는 딥러닝》 전 20장. 205쪽 완독 가이드, 그림 공책, 직접 다시 돌린 예제 코드.</sub>
+    </td>
+  </tr>
+</table>
 
-1. **손필기** — 강의·책·랩을 먼저 종이에 정리합니다. 원본 사진을 그대로 올립니다.
+---
+
+## 일하는 방식
+
+저장소는 세 층으로 쌓입니다.
+
+1. **손필기** — 강의 · 책 · 랩을 먼저 종이에 정리합니다. 원본 사진을 그대로 올립니다.
 2. **실습 랩 · write-up** — 필기한 내용을 Burp, Docker, 파이썬으로 직접 재현하고 기록합니다.
 3. **도구** — 반복하게 되는 일은 웹앱이나 스크립트로 만들어 배포합니다.
 
@@ -90,6 +134,23 @@
 | [blockchain-security-notes](https://github.com/JimProKing/blockchain-security-notes) | 스마트 컨트랙트 · DeFi 보안. 손필기 + 워게임 풀이 | 손필기 · 학습 기록 | — |
 | [google-hacking-notes](https://github.com/JimProKing/google-hacking-notes) | Google dork · GHDB 연산자와 내 서비스 노출 점검 패턴 | 노트 | — |
 
+### 종이와 펜으로 하는 암호학 (17부작)
+
+《리얼월드 암호학》의 개념을 컴퓨터 없이 손으로 계산하며 익히는 실습 교재입니다. 진짜 알고리즘과 구조는 같고 크기만 8비트 · 두 자리 수로 줄였습니다.
+모듈마다 **설명서 · 브라우저에서 자동 채점되는 실습지 · 검산용 주피터 노트북**이 한 세트이고, 공격자 역할로 직접 깨 보는 공정이 들어 있습니다(길이 확장 공격, CBC 비트 뒤집기, 난수 재사용으로 개인 키 복구 등).
+
+[01 해시](https://github.com/JimProKing/hashing_basics_study) · [02 MAC · HMAC](https://github.com/JimProKing/hmac_and_mac_study) · [03 대칭 암호화](https://github.com/JimProKing/symmetric_encryption_study) · [04 DH · RSA](https://github.com/JimProKing/asymmetric_encryption_study) · [05 비밀번호 해시](https://github.com/JimProKing/password_hashing_study) · [06 AEAD](https://github.com/JimProKing/authenticated_encryption_study) · [07 하이브리드 암호화](https://github.com/JimProKing/hybrid_encryption_study) · [08 디지털 서명](https://github.com/JimProKing/digital_signatures_study) · [09 영지식 증명 · 슈노어](https://github.com/JimProKing/schnorr_zkp_study) · [10 난수 · 키 파생](https://github.com/JimProKing/randomness_and_kdf_study) · [11 비밀 분산](https://github.com/JimProKing/secret_sharing_study) · [12 TLS · 래칫](https://github.com/JimProKing/tls_and_ratchet_study) · [13 OTP](https://github.com/JimProKing/otp_and_auth_study) · [14 머클 트리 · 작업 증명](https://github.com/JimProKing/merkle_and_pow_study) · [15 사이드채널](https://github.com/JimProKing/side_channel_study) · [16 해시 기반 서명](https://github.com/JimProKing/hash_based_signature_study) · [17 동형 암호](https://github.com/JimProKing/homomorphic_study)
+
+### AI · 컨테이너 공부 기록
+
+| 저장소 | 한 줄 | 종류 |
+| --- | --- | --- |
+| [AI-Study](https://github.com/JimProKing/AI-Study) | 《케라스 창시자에게 배우는 딥러닝》 전 20장 완독 가이드와 그림 공책 | 학습 기록 |
+| [ai-basics-notes](https://github.com/JimProKing/ai-basics-notes) · [mnist-keras-notes](https://github.com/JimProKing/mnist-keras-notes) | 책의 숫자를 내 PC에서 다시 재고, 필기와 코드를 한 줄씩 맞춘 기록 | 손필기 · 노트 |
+| [whisper-local-notes](https://github.com/JimProKing/whisper-local-notes) | 로컬 Whisper tiny/base 비교와 한국어 회의 전사 | 실험 노트 |
+| [k8s-notes](https://github.com/JimProKing/k8s-notes) | 도커 · 쿠버네티스 책 세 권의 그림 노트와 손필기 | 손필기 · 노트 |
+| [seh-overflow-lab](https://github.com/JimProKing/seh-overflow-lab) | SEH 기반 버퍼 오버플로를 x32dbg로 따라가는 실습 | 실습 랩 |
+
 ### 자격 · 교육 도구
 
 | 저장소 | 한 줄 | 종류 | 바로 보기 |
@@ -113,7 +174,7 @@
 | 저장소 | 한 줄 | 종류 | 바로 보기 |
 | --- | --- | --- | --- |
 | [xrp-dashboard](https://github.com/JimProKing/xrp-dashboard) | XRPL 온체인 · 거래소 거래량 · 김치 프리미엄 · 실시간 차트 | 대시보드 | [Live](https://web-production-7a41a.up.railway.app/) |
-| [elliott-wave-scanner](https://github.com/JimProKing/elliott-wave-scanner) | 바이낸스 상위 종목 엘리어트 파동 스캐너. GitHub Actions로 4시간마다 갱신 | 도구 | [Live](https://elliott-focused-viewer-production.up.railway.app/) |
+| [elliott-wave-scanner](https://github.com/JimProKing/elliott-wave-scanner) | 바이낸스 상위 종목 엘리어트 파동 스캐너. GitHub Actions로 4시간마다 갱신 | 도구 | — |
 | [longshort-han-nune](https://github.com/JimProKing/longshort-han-nune) | BTC·ETH·XRP 롱/숏 비율 · 지지선 · 진입/손절 시나리오 | 웹앱 | [Live](https://web-production-e7d0f.up.railway.app/) |
 | [xrpl_examples](https://github.com/JimProKing/xrpl_examples) | XRPL 기능별 파이썬 예제 12개 (지갑 · 송금 · DEX · NFT · 에스크로) | 예제 | — |
 | [elliott-wave-stock-recommender](https://github.com/JimProKing/elliott-wave-stock-recommender) | KOSPI·KOSDAQ 거래대금 상위 종목 파동 점수화 | 도구 | — |
@@ -163,23 +224,24 @@
 
 ## 걸어온 길
 
-| 시기 | 무엇을 했나 |
+| 단계 | 무엇을 했고 무엇을 얻었나 |
 | --- | --- |
-| ~2021 | 화학공학 전공 |
-| 이후 약 1년 | 화학 엔지니어. 공정 자동화 프로그램을 개인 프로젝트로 만들다가 개발에 적성을 찾음 |
-| 2022–2023 | 1인 사업자 짐앱. Flutter 교육 앱 10여 개를 iOS·Android에 출시·판매 |
-| 이후 | 출시 앱 해킹 피해 → 보안 공부 시작. 국가직 전산직 합격 |
-| 현재 | 국가기관 전산 업무 + 웹·API 보안 실습 공개. 정보보안기사 취득 |
+| 화학공학 전공 → 공정 엔지니어 | 현장의 반복 작업을 줄이려고 자동화 프로그램을 만들다가 개발이 적성임을 알게 됨 |
+| 1인 사업자 (짐앱) | Flutter 교육 앱 10여 개를 기획 · 개발 · 출시 · 판매까지 혼자 운영. 제품을 끝까지 책임지는 경험 |
+| 전환점 | 출시한 앱이 해킹 피해를 입음. 만드는 것만으로는 부족하다는 것을 겪고 보안 공부를 시작 |
+| 국가기관 전산직 | 업무 시스템의 요구분석 · 유지보수 · 테스트. 정보보안기사 취득 |
+| 지금 | 실무와 병행해 웹 · API 보안 실습, 탐지 도구, 학습 교재를 만들어 공개 |
 
 ## 다룰 수 있는 것
 
 | 영역 | |
 | --- | --- |
-| 보안 | 웹/API 취약점(SQLi · XSS · IDOR · 접근 통제 · Path Traversal · SSRF), Burp Suite, 취약 랩 설계, 로그 상관 · IOC · ATT&CK |
+| 보안 | 웹/API 취약점(SQLi · XSS · IDOR · 접근 통제 · Path Traversal · SSRF), Burp Suite, 취약 랩 설계, 로그 상관분석 · IOC · ATT&CK, 암호 프리미티브의 동작 원리와 오용 사례 |
 | 인프라 | Docker · Docker Compose, Linux, GitHub Actions, Railway 배포 |
 | 언어 | Python, Java, JavaScript, Dart, SQL |
 | 업무 스택 | Java · Spring · JSP · WebSquare · DB2 · XML 전문 · 형상관리 · 테스트 |
 | 백엔드 | FastAPI, Flask, Django, Express, SQLite |
+| 제품 | 기획 → 개발 → 스토어 출시 → 운영을 혼자 해 본 경험, Flutter 앱 10여 개 |
 
 ## 연락
 
@@ -193,14 +255,15 @@
 <details>
 <summary><b>English</b></summary>
 
-**Young-chan Lee (JimProKing)** — public-sector IT engineer studying security by writing it down by hand, then rebuilding it in code.
+**Young-chan Lee (JimProKing)** — I built and sold products, got one of them hacked, and moved to the defending side.
 
-Chemical engineering → plant process engineer → indie developer (10+ Flutter apps shipped to App Store / Google Play) → IT at a national institution. After one of my apps was hacked I turned to security and earned the Korean *Information Security Engineer* certification.
+Chemical engineering → plant process engineer → indie developer (10+ Flutter apps shipped to the App Store and Google Play) → IT engineer at a national institution. I hold the Korean *Information Security Engineer* certification, and I publish what I study as vulnerable labs, detection tooling and hands-on course material.
 
-- **Handwritten notes:** docker-notes, info-sec-memo (82 pages), blockchain-security-notes, PortSwigger write-ups with annotated screenshots
-- **Labs:** webhacking-bible-lab, VulnBoard, sql-injection-lab, api-hacking-notes, dreamhack
 - **Defensive tooling:** aegis-cortex (multi-source log correlation, IOC matching, ATT&CK mapping), optical-qr-transfer (air-gapped file transfer experiment)
-- **Shipping:** 10+ mobile apps, several Railway-deployed web apps, GitHub Actions pipelines
+- **Labs:** webhacking-bible-lab (live), VulnBoard, sql-injection-lab, api-hacking-notes, dreamhack, seh-overflow-lab
+- **Course material:** a 17-part pen-and-paper cryptography series (hashing, MAC, block ciphers, RSA, signatures, TLS, zero-knowledge proofs), each with a guide, an auto-graded worksheet and a notebook
+- **Handwritten notes:** docker-notes, k8s-notes, info-sec-memo (82 pages), PortSwigger write-ups with annotated screenshots
+- **Shipping:** 10+ mobile apps, several live web apps on Railway, GitHub Actions pipelines
 
 Contact: caramel2516@naver.com
 
