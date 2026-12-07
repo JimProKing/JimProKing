@@ -18,7 +18,7 @@
 
 ---
 
-## 대표 작업
+## 먼저 보여 드리고 싶은 여섯 가지
 
 <table>
   <tr>
@@ -55,7 +55,7 @@
 
 ---
 
-## 일하는 방식
+## 손으로 쓰고, 직접 뚫어 보고, 도구로 남깁니다
 
 저장소는 세 층으로 쌓입니다.
 
@@ -67,7 +67,7 @@
 
 ---
 
-## 손으로 정리한 노트
+## 모든 공부는 종이에서 시작합니다
 
 아래는 각 저장소에 원본 그대로 올린 필기입니다. 사진을 누르면 해당 저장소로 이동합니다.
 
@@ -110,9 +110,9 @@
 
 ---
 
-## 프로젝트 지도
+## 길 잃지 않게 그린 프로젝트 지도
 
-### 탐지 · 방어 · 인프라
+### 지키는 쪽 · 탐지 · 방어 · 인프라
 
 | 저장소 | 한 줄 | 종류 | 바로 보기 |
 | --- | --- | --- | --- |
@@ -120,7 +120,7 @@
 | [docker-notes](https://github.com/JimProKing/docker-notes) | 컨테이너 격리(namespace·cgroup)와 명령어를 손필기 + 파이썬 예제로 | 손필기 · 노트 | — |
 | [optical-qr-transfer](https://github.com/JimProKing/optical-qr-transfer) | 네트워크 없이 화면 QR과 카메라만으로 파일 전송. 에어갭·망분리 실험 | 도구 | [시연 GIF](https://github.com/JimProKing/optical-qr-transfer#시연) |
 
-### 웹 · API 보안 실습
+### 뚫어 보는 쪽 · 웹 · API 보안 실습
 
 | 저장소 | 한 줄 | 종류 | 바로 보기 |
 | --- | --- | --- | --- |
@@ -141,7 +141,7 @@
 
 [01 해시](https://github.com/JimProKing/hashing_basics_study) · [02 MAC · HMAC](https://github.com/JimProKing/hmac_and_mac_study) · [03 대칭 암호화](https://github.com/JimProKing/symmetric_encryption_study) · [04 DH · RSA](https://github.com/JimProKing/asymmetric_encryption_study) · [05 비밀번호 해시](https://github.com/JimProKing/password_hashing_study) · [06 AEAD](https://github.com/JimProKing/authenticated_encryption_study) · [07 하이브리드 암호화](https://github.com/JimProKing/hybrid_encryption_study) · [08 디지털 서명](https://github.com/JimProKing/digital_signatures_study) · [09 영지식 증명 · 슈노어](https://github.com/JimProKing/schnorr_zkp_study) · [10 난수 · 키 파생](https://github.com/JimProKing/randomness_and_kdf_study) · [11 비밀 분산](https://github.com/JimProKing/secret_sharing_study) · [12 TLS · 래칫](https://github.com/JimProKing/tls_and_ratchet_study) · [13 OTP](https://github.com/JimProKing/otp_and_auth_study) · [14 머클 트리 · 작업 증명](https://github.com/JimProKing/merkle_and_pow_study) · [15 사이드채널](https://github.com/JimProKing/side_channel_study) · [16 해시 기반 서명](https://github.com/JimProKing/hash_based_signature_study) · [17 동형 암호](https://github.com/JimProKing/homomorphic_study)
 
-### AI · 컨테이너 공부 기록
+### 지금 배우는 중 · AI · 컨테이너
 
 | 저장소 | 한 줄 | 종류 |
 | --- | --- | --- |
@@ -151,7 +151,7 @@
 | [k8s-notes](https://github.com/JimProKing/k8s-notes) | 도커 · 쿠버네티스 책 세 권의 그림 노트와 손필기 | 손필기 · 노트 |
 | [seh-overflow-lab](https://github.com/JimProKing/seh-overflow-lab) | SEH 기반 버퍼 오버플로를 x32dbg로 따라가는 실습 | 실습 랩 |
 
-### 자격 · 교육 도구
+### 공부한 것을 남도 쓸 수 있게 · 자격 · 교육 도구
 
 | 저장소 | 한 줄 | 종류 | 바로 보기 |
 | --- | --- | --- | --- |
@@ -159,7 +159,7 @@
 | [security-exam-study](https://github.com/JimProKing/security-exam-study) | 정보보안기사 실기 단답·서술·실무형을 숨김/펼침으로 연습 | 웹 | — |
 | [aegis-protocol](https://github.com/JimProKing/aegis-protocol) | CIA부터 탐지·대응까지 10개 작전으로 판단력을 훈련하는 브라우저 게임 | 교육 게임 | — |
 
-### 제품 · 접근성
+### 누군가 실제로 쓰는 것 · 제품 · 접근성
 
 | 저장소 | 한 줄 | 종류 | 바로 보기 |
 | --- | --- | --- | --- |
@@ -169,7 +169,7 @@
 | [brush-zombie-fps](https://github.com/JimProKing/brush-zombie-fps) | 붓을 던지는 1인칭 미니 게임 (Three.js + Electron) | 게임 | — |
 | [portfolio-youngchan](https://github.com/JimProKing/portfolio-youngchan) | 개인 소개 웹사이트 | 웹 | [Live](https://web-production-d48cbf.up.railway.app/) |
 
-### 데이터 · 핀테크
+### 숫자를 읽는 도구 · 데이터 · 핀테크
 
 | 저장소 | 한 줄 | 종류 | 바로 보기 |
 | --- | --- | --- | --- |
@@ -179,7 +179,7 @@
 | [xrpl_examples](https://github.com/JimProKing/xrpl_examples) | XRPL 기능별 파이썬 예제 12개 (지갑 · 송금 · DEX · NFT · 에스크로) | 예제 | — |
 | [elliott-wave-stock-recommender](https://github.com/JimProKing/elliott-wave-stock-recommender) | KOSPI·KOSDAQ 거래대금 상위 종목 파동 점수화 | 도구 | — |
 
-### Flutter 앱 (1인 사업 · 짐앱)
+### 혼자 만들어 스토어에 올린 앱 · Flutter (짐앱)
 
 교육 · 자격 대비 앱 10여 개를 기획부터 App Store / Google Play 출시·판매까지 혼자 운영했습니다.  
 소스 일부: [MiracleMorning](https://github.com/JimProKing/MiracleMorning) · [Legend_Of_Eng_Basic](https://github.com/JimProKing/Legend_Of_Eng_Basic) · [LOC_ProcessControll](https://github.com/JimProKing/LOC_ProcessControll)
@@ -222,7 +222,7 @@
 
 ---
 
-## 걸어온 길
+## 화학공장에서 보안까지, 걸어온 길
 
 | 단계 | 무엇을 했고 무엇을 얻었나 |
 | --- | --- |
@@ -232,7 +232,7 @@
 | 국가기관 전산직 | 업무 시스템의 요구분석 · 유지보수 · 테스트. 정보보안기사 취득 |
 | 지금 | 실무와 병행해 웹 · API 보안 실습, 탐지 도구, 학습 교재를 만들어 공개 |
 
-## 다룰 수 있는 것
+## 지금 손에 익은 기술
 
 | 영역 | |
 | --- | --- |
@@ -243,7 +243,7 @@
 | 백엔드 | FastAPI, Flask, Django, Express, SQLite |
 | 제품 | 기획 → 개발 → 스토어 출시 → 운영을 혼자 해 본 경험, Flutter 앱 10여 개 |
 
-## 연락
+## 함께 일할 이야기는 여기로
 
 - Email: caramel2516@naver.com
 - KakaoTalk: caramel112
