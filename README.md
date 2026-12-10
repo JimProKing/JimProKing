@@ -1,4 +1,4 @@
-# 이영찬 · JimProKing
+# JimProKing
 
 ### 만들어서 팔아 봤고, 뚫려 봤고, 그래서 지키는 쪽으로 온 개발자입니다.
 
@@ -255,7 +255,7 @@
 <details>
 <summary><b>English</b></summary>
 
-**Young-chan Lee (JimProKing)** — I built and sold products, got one of them hacked, and moved to the defending side.
+**JimProKing** — I built and sold products, got one of them hacked, and moved to the defending side.
 
 Chemical engineering → plant process engineer → indie developer (10+ Flutter apps shipped to the App Store and Google Play) → IT engineer at a national institution. I hold the Korean *Information Security Engineer* certification, and I publish what I study as vulnerable labs, detection tooling and hands-on course material.
 
