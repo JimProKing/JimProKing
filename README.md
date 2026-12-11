@@ -247,6 +247,7 @@
 
 - Email: caramel2516@naver.com
 - KakaoTalk: caramel112
+- Blog (취약점분석): https://jimmy1592.tistory.com/m/category/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88/%EC%B7%A8%EC%95%BD%EC%A0%90%EB%B6%84%EC%84%9D
 
 <sub>제 담당 업무 시스템과 미공개 취약점 내용은 공유하지 않습니다.</sub>
 
