@@ -1,10 +1,11 @@
 ### JimProKing
 
-현재 국가기관 전산직으로 업무 시스템의 요구분석 · 유지보수 · 테스트를 맡고 있다. 실무와 병행해 웹 · API 보안을 공부하며, 공부한 것을 **취약 랩 · 탐지 도구 · 실습 교재**로 만들어 공개하고 있다. 정보보안기사 · 정보처리기사를 보유하고 있다.
+현재 국가기관 전산직으로 업무 시스템의 요구분석 · 유지보수 · 테스트를 맡고 있다. 실무와 병행해 웹 · API 보안을 공부하며, 공부한 것을 **취약 랩 · 탐지 도구 · 실습 교재**로 만들어 공개하고 있다. 정보보안기사 · 정보처리기사를 보유하고 있으며, Anthropic Claude Cyber Verification Program(CVP) 승인을 받았다.
 
 화학공학을 전공하고 공정 엔지니어로 일하다 현장 반복 작업을 줄이는 자동화 프로그램을 만들며 개발을 시작했다. 이후 1인 사업자(짐앱)로 교육 · 자격 대비 앱 10여 개를 기획부터 App Store / Google Play 출시 · 판매까지 혼자 운영했고, 출시한 앱이 해킹 피해를 입은 것을 계기로 보안으로 방향을 틀었다. 모든 공부는 종이에 먼저 손으로 정리하고, 원본 필기를 그대로 저장소에 올린다.
 
 [![Blog Badge](https://img.shields.io/badge/Blog-취약점분석-black?style=flat-square&logo=tistory&logoColor=white)](https://jimmy1592.tistory.com/m/category/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88/%EC%B7%A8%EC%95%BD%EC%A0%90%EB%B6%84%EC%84%9D)
+[![YouTube Badge](https://img.shields.io/badge/YouTube-디지털서당-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@%EB%94%94%EC%A7%80%ED%84%B8%EC%84%9C%EB%8B%B9-666)
 [![Email Badge](https://img.shields.io/badge/Email-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:caramel2516@naver.com)
 [![KakaoTalk Badge](https://img.shields.io/badge/KakaoTalk-caramel112-FFCD00?style=flat-square&logo=kakaotalk&logoColor=black)](#연락처)
 
@@ -18,6 +19,7 @@
 
 - 정보보안기사
 - 정보처리기사
+- Anthropic Claude Cyber Verification Program(CVP) 승인
 - 사무자동화산업기사
 - 컴퓨터활용능력 1급
 - 한국사능력검정시험 2급
@@ -160,6 +162,7 @@
 
 - Email : caramel2516@naver.com
 - KakaoTalk : caramel112
+- YouTube : [디지털서당](https://www.youtube.com/@%EB%94%94%EC%A7%80%ED%84%B8%EC%84%9C%EB%8B%B9-666)
 - Blog : [취약점분석](https://jimmy1592.tistory.com/m/category/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88/%EC%B7%A8%EC%95%BD%EC%A0%90%EB%B6%84%EC%84%9D)
 
 <sub>담당 업무 시스템과 미공개 취약점 내용은 공유하지 않습니다.</sub>
@@ -169,7 +172,7 @@
 
 **JimProKing** — I built and sold products, got one of them hacked, and moved to the defending side.
 
-Chemical engineering → plant process engineer → indie developer (10+ Flutter apps shipped to the App Store and Google Play) → IT engineer at a national institution. I hold the Korean *Information Security Engineer* certification, and I publish what I study as vulnerable labs, detection tooling and hands-on course material.
+Chemical engineering → plant process engineer → indie developer (10+ Flutter apps shipped to the App Store and Google Play) → IT engineer at a national institution. I hold the Korean *Information Security Engineer* certification, am approved under Anthropic's Claude Cyber Verification Program (CVP), and I publish what I study as vulnerable labs, detection tooling and hands-on course material.
 
 - **Defensive tooling:** aegis-cortex (multi-source log correlation, IOC matching, ATT&CK mapping), optical-qr-transfer (air-gapped file transfer experiment)
 - **Labs:** webhacking-bible-lab (live), VulnBoard, sql-injection-lab, api-hacking-notes, dreamhack, seh-overflow-lab
