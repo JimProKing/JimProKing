@@ -5,6 +5,7 @@
 화학공학을 전공하고 공정 엔지니어로 일하다 현장 반복 작업을 줄이는 자동화 프로그램을 만들며 개발을 시작했다. 이후 1인 사업자(짐앱)로 교육 · 자격 대비 앱 10여 개를 기획부터 App Store / Google Play 출시 · 판매까지 혼자 운영했고, 출시한 앱이 해킹 피해를 입은 것을 계기로 보안으로 방향을 틀었다. 모든 공부는 종이에 먼저 손으로 정리하고, 원본 필기를 그대로 저장소에 올린다.
 
 [![Blog Badge](https://img.shields.io/badge/Blog-취약점분석-black?style=flat-square&logo=tistory&logoColor=white)](https://jimmy1592.tistory.com/m/category/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88/%EC%B7%A8%EC%95%BD%EC%A0%90%EB%B6%84%EC%84%9D)
+[![YouTube Badge](https://img.shields.io/badge/YouTube-디지털서당-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@%EB%94%94%EC%A7%80%ED%84%B8%EC%84%9C%EB%8B%B9-666)
 [![Email Badge](https://img.shields.io/badge/Email-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:caramel2516@naver.com)
 [![KakaoTalk Badge](https://img.shields.io/badge/KakaoTalk-caramel112-FFCD00?style=flat-square&logo=kakaotalk&logoColor=black)](#연락처)
 
@@ -161,6 +162,7 @@
 
 - Email : caramel2516@naver.com
 - KakaoTalk : caramel112
+- YouTube : [디지털서당](https://www.youtube.com/@%EB%94%94%EC%A7%80%ED%84%B8%EC%84%9C%EB%8B%B9-666)
 - Blog : [취약점분석](https://jimmy1592.tistory.com/m/category/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88/%EC%B7%A8%EC%95%BD%EC%A0%90%EB%B6%84%EC%84%9D)
 
 <sub>담당 업무 시스템과 미공개 취약점 내용은 공유하지 않습니다.</sub>
