@@ -1,13 +1,41 @@
 ### JimProKing
 
-현재 국가기관 전산직으로 업무 시스템의 요구분석 · 유지보수 · 테스트를 맡고 있다. 실무와 병행해 웹 · API 보안을 공부하며, 공부한 것을 **취약 랩 · 탐지 도구 · 실습 교재**로 만들어 공개하고 있다. 정보보안기사 · 정보처리기사를 보유하고 있으며, Anthropic Claude Cyber Verification Program(CVP) 승인을 받았다.
+현재 국가기관 전산직으로 업무 시스템의 요구분석 · 유지보수 · 테스트를 맡고 있다. 실무와 병행해 **취약점 분석**(리눅스 백도어 · 메모리 취약점 · 웹 파서 경계 · CVE)을 파고들며, 분석한 것을 **재현 랩 · 블로그 분석 글 · 영상 강의** 세 갈래로 공개하고 있다. 정보보안기사 · 정보처리기사를 보유하고 있으며, Anthropic Claude Cyber Verification Program(CVP) 승인을 받았다.
 
 화학공학을 전공하고 공정 엔지니어로 일하다 현장 반복 작업을 줄이는 자동화 프로그램을 만들며 개발을 시작했다. 이후 1인 사업자(짐앱)로 교육 · 자격 대비 앱 10여 개를 기획부터 App Store / Google Play 출시 · 판매까지 혼자 운영했고, 출시한 앱이 해킹 피해를 입은 것을 계기로 보안으로 방향을 틀었다. 모든 공부는 종이에 먼저 손으로 정리하고, 원본 필기를 그대로 저장소에 올린다.
 
-[![Blog Badge](https://img.shields.io/badge/Blog-취약점분석-black?style=flat-square&logo=tistory&logoColor=white)](https://jimmy1592.tistory.com/m/category/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88/%EC%B7%A8%EC%95%BD%EC%A0%90%EB%B6%84%EC%84%9D)
+[![Blog Badge](https://img.shields.io/badge/Blog-디지털서당_취약점분석-black?style=flat-square&logo=tistory&logoColor=white)](https://jimmy1592.tistory.com/m/category/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88/%EC%B7%A8%EC%95%BD%EC%A0%90%EB%B6%84%EC%84%9D)
 [![YouTube Badge](https://img.shields.io/badge/YouTube-디지털서당-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@%EB%94%94%EC%A7%80%ED%84%B8%EC%84%9C%EB%8B%B9-666)
 [![Email Badge](https://img.shields.io/badge/Email-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:caramel2516@naver.com)
 [![KakaoTalk Badge](https://img.shields.io/badge/KakaoTalk-caramel112-FFCD00?style=flat-square&logo=kakaotalk&logoColor=black)](#연락처)
+
+### 취약점 분석 대표작
+
+> 분석 하나를 **블로그 글(원리) → GitHub 랩(재현) → 유튜브(시연)** 세 가지로 남긴다.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=zB_IhpnO8E4"><img src="https://img.youtube.com/vi/zB_IhpnO8E4/hqdefault.jpg" alt="BPFDoor 탐지 실습 영상" width="100%"></a>
+      <br><b><a href="https://github.com/JimProKing/bpfdoor-lab">bpfdoor-lab</a> · 포트를 열지 않는 리눅스 백도어</b>
+      <br><sub>2025 SKT 침해에 쓰인 BPFDoor를 무해한 시뮬레이터로 재현하고, 소켓 · 바이너리 · 프로세스 점검 스크립트로 탐지 (Docker)</sub>
+      <br><sub><a href="https://jimmy1592.tistory.com/97">블로그 분석</a> · <a href="https://www.youtube.com/watch?v=zB_IhpnO8E4">영상</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=ILNBQrYn424"><img src="https://img.youtube.com/vi/ILNBQrYn424/hqdefault.jpg" alt="SEH 오버플로 실습 영상" width="100%"></a>
+      <br><b><a href="https://github.com/JimProKing/seh-overflow-lab">seh-overflow-lab</a> · 예외 처리기를 가로채 계산기 띄우기</b>
+      <br><sub>SEH 레코드 덮어쓰기 → POP POP RET → 셸코드 실행을 x32dbg로 한 단계씩 확인, GS · SafeSEH · SEHOP · DEP · ASLR을 하나씩 켜며 무엇이 어디를 막는지 검증</sub>
+      <br><sub><a href="https://jimproking.github.io/seh-overflow-lab/">인터랙티브 설명서</a> · <a href="https://jimmy1592.tistory.com/78">블로그 일지</a> · <a href="https://www.youtube.com/watch?v=ILNBQrYn424">영상</a></sub>
+    </td>
+  </tr>
+</table>
+
+- 2026.12 : [type-confusion-lab](https://github.com/JimProKing/type-confusion-lab) : 오버플로 없이 종류 검사 한 줄이 빠져 EIP가 넘어가는 과정, 정보 누출로 ASLR 우회까지 ([설명서](https://jimproking.github.io/type-confusion-lab/) · [블로그](https://jimmy1592.tistory.com/95) · [영상](https://www.youtube.com/watch?v=AUedIVZ2S4U))
+- 2026.12 : [sqli-xss-parser-boundary-lab](https://github.com/JimProKing/sqli-xss-parser-boundary-lab) : SQLite 바이트코드 · HTML 토크나이저 · 유니코드 정규화로 데이터가 명령어가 되는 순간을 관찰하고 AST로 교정 검증 ([블로그](https://jimmy1592.tistory.com/98) · [영상](https://www.youtube.com/watch?v=SVAWtHO4-Lw))
+- 2026.12 : [CVE-2026-47499](https://jimmy1592.tistory.com/93) : 게스트 VM이 호스트 GPU 드라이버의 "선 밖"을 읽는 NVIDIA vGPU 취약점 분석 (블로그)
+- 2026.12 : [CVE-2025-29867](https://jimmy1592.tistory.com/83) : 한컴오피스 한워드 .doc 파서 Type Confusion 분석 (블로그)
+
+<sub>전체 분석 글: <a href="https://jimmy1592.tistory.com/m/category/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88/%EC%B7%A8%EC%95%BD%EC%A0%90%EB%B6%84%EC%84%9D">디지털서당 · 취약점분석</a> · 영상: <a href="https://www.youtube.com/@%EB%94%94%EC%A7%80%ED%84%B8%EC%84%9C%EB%8B%B9-666">YouTube 디지털서당</a></sub>
 
 ### 경력
 
@@ -31,9 +59,8 @@
 - 2026.08 : [optical-qr-transfer](https://github.com/JimProKing/optical-qr-transfer) : 네트워크 없이 화면 QR과 카메라만으로 파일 전송, 에어갭 · 망분리 실험 ([시연 GIF](https://github.com/JimProKing/optical-qr-transfer#시연))
 - 2026.07 : [aegis-cortex](https://github.com/JimProKing/aegis-cortex) : 인증 · 방화벽 · 프록시 · DNS · EDR 로그 상관분석으로 킬체인 재구성, MITRE ATT&CK 매핑, IOC 매칭, 분석가용 리포트
 
-### 실습 랩 · Write-up
+### 웹 해킹 랩 · Write-up
 
-- 2026.12 : [seh-overflow-lab](https://github.com/JimProKing/seh-overflow-lab) : SEH 기반 버퍼 오버플로를 x32dbg로 따라가는 실습
 - 2026.08 : [File-Path-Traversal-simple](https://github.com/JimProKing/File-Path-Traversal-simple) : PortSwigger Path Traversal 풀이 + Burp 없이 재현하는 스크립트 (손글씨 주석)
 - 2026.08 : [Unprotected-Admin-Functionality-simple](https://github.com/JimProKing/Unprotected-Admin-Functionality-simple) : PortSwigger 접근 통제 랩 5개 풀이 + 점검 스크립트 (손글씨 주석)
 - 2026.08 : [dreamhack](https://github.com/JimProKing/dreamhack) : Dreamhack Path와 워게임, 관찰 → 가설 → 검증 순서로 기록
@@ -122,7 +149,7 @@
 
 ### 기술
 
-- 보안 : 웹/API 취약점(SQLi · XSS · IDOR · 접근 통제 · Path Traversal · SSRF), Burp Suite, 취약 랩 설계, 로그 상관분석 · IOC · ATT&CK, 암호 프리미티브의 동작 원리와 오용 사례
+- 보안 : 메모리 취약점(SEH 오버플로 · Type Confusion, x32dbg), 리눅스 백도어 탐지(BPFDoor), CVE 분석, 웹/API 취약점(SQLi · XSS · IDOR · 접근 통제 · Path Traversal · SSRF), Burp Suite, 취약 랩 설계, 로그 상관분석 · IOC · ATT&CK, 암호 프리미티브의 동작 원리와 오용 사례
 - 인프라 : Docker · Docker Compose, Linux, GitHub Actions, Railway 배포
 - 언어 : Python, Java, JavaScript, Dart, SQL
 - 업무 : Java · Spring · JSP · WebSquare · DB2 · XML 전문 · 형상관리 · 테스트
@@ -163,7 +190,7 @@
 - Email : caramel2516@naver.com
 - KakaoTalk : caramel112
 - YouTube : [디지털서당](https://www.youtube.com/@%EB%94%94%EC%A7%80%ED%84%B8%EC%84%9C%EB%8B%B9-666)
-- Blog : [취약점분석](https://jimmy1592.tistory.com/m/category/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88/%EC%B7%A8%EC%95%BD%EC%A0%90%EB%B6%84%EC%84%9D)
+- Blog : [디지털서당](https://jimmy1592.tistory.com) · [취약점분석](https://jimmy1592.tistory.com/m/category/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88/%EC%B7%A8%EC%95%BD%EC%A0%90%EB%B6%84%EC%84%9D)
 
 <sub>담당 업무 시스템과 미공개 취약점 내용은 공유하지 않습니다.</sub>
 
@@ -174,8 +201,9 @@
 
 Chemical engineering → plant process engineer → indie developer (10+ Flutter apps shipped to the App Store and Google Play) → IT engineer at a national institution. I hold the Korean *Information Security Engineer* certification, am approved under Anthropic's Claude Cyber Verification Program (CVP), and I publish what I study as vulnerable labs, detection tooling and hands-on course material.
 
+- **Vulnerability analysis (featured):** bpfdoor-lab (BPF-based Linux backdoor, simulator + detection scripts), seh-overflow-lab (SEH overwrite step by step in x32dbg), type-confusion-lab, sqli-xss-parser-boundary-lab, plus CVE write-ups on my blog, each paired with a YouTube walkthrough
 - **Defensive tooling:** aegis-cortex (multi-source log correlation, IOC matching, ATT&CK mapping), optical-qr-transfer (air-gapped file transfer experiment)
-- **Labs:** webhacking-bible-lab (live), VulnBoard, sql-injection-lab, api-hacking-notes, dreamhack, seh-overflow-lab
+- **Labs:** webhacking-bible-lab (live), VulnBoard, sql-injection-lab, api-hacking-notes, dreamhack
 - **Course material:** a 17-part pen-and-paper cryptography series (hashing, MAC, block ciphers, RSA, signatures, TLS, zero-knowledge proofs), each with a guide, an auto-graded worksheet and a notebook
 - **Handwritten notes:** docker-notes, k8s-notes, info-sec-memo (82 pages), PortSwigger write-ups with annotated screenshots
 - **Shipping:** 10+ mobile apps, several live web apps on Railway, GitHub Actions pipelines
