@@ -2,12 +2,47 @@
 
 현재 국가기관 전산직으로 업무 시스템의 요구분석 · 유지보수 · 테스트를 맡고 있다. 실무와 병행해 **취약점 분석**(리눅스 백도어 · 메모리 취약점 · 웹 파서 경계 · CVE)을 파고들며, 분석한 것을 **재현 랩 · 블로그 분석 글 · 영상 강의** 세 갈래로 공개하고 있다. 정보보안기사 · 정보처리기사를 보유하고 있으며, Anthropic Claude Cyber Verification Program(CVP) 승인을 받았다.
 
-화학공학을 전공하고 공정 엔지니어로 일하다 현장 반복 작업을 줄이는 자동화 프로그램을 만들며 개발을 시작했다. 이후 1인 사업자(짐앱)로 교육 · 자격 대비 앱 10여 개를 기획부터 App Store / Google Play 출시 · 판매까지 혼자 운영했고, 출시한 앱이 해킹 피해를 입은 것을 계기로 보안으로 방향을 틀었다. 모든 공부는 종이에 먼저 손으로 정리하고, 원본 필기를 그대로 저장소에 올린다.
+화학공학을 전공하고 공정 엔지니어로 일하다 현장 반복 작업을 줄이는 자동화 프로그램을 만들며 개발을 시작했다. 이후 1인 사업자(짐앱)로 교육 · 자격 대비 앱 10여 개를 기획부터 App Store / Google Play 출시 · 판매까지 혼자 운영했고, 출시한 앱이 해킹 피해를 입은 것을 계기로 보안으로 방향을 틀었다. 모든 공부는 종이에 먼저 손으로 정리하고, 원본 필기를 그대로 저장소에 올린다. 최근에는 같은 방식으로 **딥러닝**을 공부해, 책 한 권을 코드에서 바로 찾아 쓰는 사전으로 다시 엮었다.
 
+[![Deep Learning Badge](https://img.shields.io/badge/NEW-딥러닝_객체_사전-7C3AED?style=flat-square&logo=keras&logoColor=white)](https://jimproking.github.io/deep-learning-object-dictionary/)
 [![Blog Badge](https://img.shields.io/badge/Blog-디지털서당_취약점분석-black?style=flat-square&logo=tistory&logoColor=white)](https://jimmy1592.tistory.com/m/category/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88/%EC%B7%A8%EC%95%BD%EC%A0%90%EB%B6%84%EC%84%9D)
 [![YouTube Badge](https://img.shields.io/badge/YouTube-디지털서당-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@%EB%94%94%EC%A7%80%ED%84%B8%EC%84%9C%EB%8B%B9-666)
 [![Email Badge](https://img.shields.io/badge/Email-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:caramel2516@naver.com)
 [![KakaoTalk Badge](https://img.shields.io/badge/KakaoTalk-caramel112-FFCD00?style=flat-square&logo=kakaotalk&logoColor=black)](#연락처)
+
+### 딥러닝 객체 사전 · 최신작
+
+> 딥러닝 책 한 권을 장(章) 순서가 아니라 **코드에서 만나는 이름 그대로**, **객체 40개 · 모듈 320개**로 다시 엮었다.
+
+<a href="https://jimproking.github.io/deep-learning-object-dictionary/"><img src="https://raw.githubusercontent.com/JimProKing/deep-learning-object-dictionary/main/docs/img/hero.png" alt="딥러닝 객체 사전" width="100%"></a>
+
+<p align="center">
+  <b><a href="https://jimproking.github.io/deep-learning-object-dictionary/">바로 보기</a></b> ·
+  <a href="https://github.com/JimProKing/deep-learning-object-dictionary">GitHub</a> ·
+  <a href="https://jimmy1592.tistory.com/101">소개 글</a>
+</p>
+
+- **모듈 하나 = 개념 하나 = 화면 한 장.** 제목이 곧 결론이고, 모든 모듈이 `제목(결론) → 핵심 한 줄 → 암산되는 숫자 예시 → 코드 줄별 해설 → 착각 주의` 순서로 같다
+- **설명 대신 숫자.** 브로드캐스팅은 두 줄, 합성곱은 4×4 격자, 어텐션은 `점곱 → softmax → 가중합` 숫자 세 줄로 따라간다
+- **노트 · 마인드맵 · 실습설명서.** 손필기 61장에서 개념으로, 개념에서 코드로 넘어가고, 객체마다 먼저 알아야 할 것과 다음에 열리는 것을 선으로 잇는다
+- **범위.** 텐서의 대괄호 세는 법부터 CNN · RNN · 트랜스포머 · LoRA/RAG · VAE · 디퓨전까지. 순수 HTML · CSS · JS로 만들어 설치나 로그인 없이 열린다
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/JimProKing/deep-learning-object-dictionary/main/docs/img/f4.png" alt="shape (256, 256, 3)" width="100%">
+      <br><sub><b>shape</b> · 256×256 숫자판 3장</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/JimProKing/deep-learning-object-dictionary/main/docs/img/f2.png" alt="합성곱" width="100%">
+      <br><sub><b>합성곱</b> · 창을 밀며 곱해서 더하기</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/JimProKing/deep-learning-object-dictionary/main/docs/img/f3.png" alt="어텐션" width="100%">
+      <br><sub><b>어텐션</b> · 수식 없이 숫자 세 줄</sub>
+    </td>
+  </tr>
+</table>
 
 ### 취약점 분석 대표작
 
@@ -78,9 +113,12 @@
 - [01 해시](https://github.com/JimProKing/hashing_basics_study) · [02 MAC · HMAC](https://github.com/JimProKing/hmac_and_mac_study) · [03 대칭 암호화](https://github.com/JimProKing/symmetric_encryption_study) · [04 DH · RSA](https://github.com/JimProKing/asymmetric_encryption_study) · [05 비밀번호 해시](https://github.com/JimProKing/password_hashing_study) · [06 AEAD](https://github.com/JimProKing/authenticated_encryption_study)
 - [07 하이브리드 암호화](https://github.com/JimProKing/hybrid_encryption_study) · [08 디지털 서명](https://github.com/JimProKing/digital_signatures_study) · [09 영지식 증명 · 슈노어](https://github.com/JimProKing/schnorr_zkp_study) · [10 난수 · 키 파생](https://github.com/JimProKing/randomness_and_kdf_study) · [11 비밀 분산](https://github.com/JimProKing/secret_sharing_study) · [12 TLS · 래칫](https://github.com/JimProKing/tls_and_ratchet_study)
 - [13 OTP](https://github.com/JimProKing/otp_and_auth_study) · [14 머클 트리 · 작업 증명](https://github.com/JimProKing/merkle_and_pow_study) · [15 사이드채널](https://github.com/JimProKing/side_channel_study) · [16 해시 기반 서명](https://github.com/JimProKing/hash_based_signature_study) · [17 동형 암호](https://github.com/JimProKing/homomorphic_study)
+- 번외 : [sha256](https://github.com/JimProKing/sha256) : `"CAT"`의 패딩 → 메시지 스케줄 → 64라운드 → 최종 해시까지 모든 중간값을 손계산하고, 아무 문자열이나 넣어 단계별로 다시 돌려 보는 페이지 ([직접 넣어 보기](https://jimproking.github.io/sha256/blog.html))
 
 ### 학습 기록 · 손필기
 
+- 2026.12 : [deep-learning-object-dictionary](https://github.com/JimProKing/deep-learning-object-dictionary) : 아래 AI-Study 필기를 객체 40개 · 모듈 320개로 재구성한 사전 ([바로 보기](https://jimproking.github.io/deep-learning-object-dictionary/) · [소개 글](https://jimmy1592.tistory.com/101))
+- 2026.12 : [prompt-vocab-study](https://github.com/JimProKing/prompt-vocab-study) : 《AI 프롬프트 어휘 사전》의 어휘 100개를 여섯 칸 작업 명세서로 정리하고, 효과가 정말 있는지 실험 100건으로 확인
 - 2026.11 : [AI-Study](https://github.com/JimProKing/AI-Study) : 《케라스 창시자에게 배우는 딥러닝》 전 20장, 205쪽 완독 가이드 · 그림 공책 · 예제 코드
 - 2026.11 : [ai-basics-notes](https://github.com/JimProKing/ai-basics-notes) · [mnist-keras-notes](https://github.com/JimProKing/mnist-keras-notes) : 책의 숫자를 내 PC에서 다시 재고, 필기와 코드를 한 줄씩 맞춘 기록
 - 2026.11 : [whisper-local-notes](https://github.com/JimProKing/whisper-local-notes) : 로컬 Whisper tiny/base 비교와 한국어 회의 전사
@@ -150,6 +188,7 @@
 ### 기술
 
 - 보안 : 메모리 취약점(SEH 오버플로 · Type Confusion, x32dbg), 리눅스 백도어 탐지(BPFDoor), CVE 분석, 웹/API 취약점(SQLi · XSS · IDOR · 접근 통제 · Path Traversal · SSRF), Burp Suite, 취약 랩 설계, 로그 상관분석 · IOC · ATT&CK, 암호 프리미티브의 동작 원리와 오용 사례
+- AI 학습 : Keras 기반 딥러닝(CNN · RNN · 트랜스포머 · VAE · 디퓨전), 로컬 Whisper 전사, 프롬프트 설계 실험
 - 인프라 : Docker · Docker Compose, Linux, GitHub Actions, Railway 배포
 - 언어 : Python, Java, JavaScript, Dart, SQL
 - 업무 : Java · Spring · JSP · WebSquare · DB2 · XML 전문 · 형상관리 · 테스트
@@ -201,10 +240,11 @@
 
 Chemical engineering → plant process engineer → indie developer (10+ Flutter apps shipped to the App Store and Google Play) → IT engineer at a national institution. I hold the Korean *Information Security Engineer* certification, am approved under Anthropic's Claude Cyber Verification Program (CVP), and I publish what I study as vulnerable labs, detection tooling and hands-on course material.
 
+- **Deep Learning Object Dictionary (new):** a deep learning textbook rebuilt as 40 objects and 320 one-screen modules, named after what you meet in code (`Conv2D`, `MultiHeadAttention`), each with a hand-checkable numeric example and line-by-line code notes ([live](https://jimproking.github.io/deep-learning-object-dictionary/))
 - **Vulnerability analysis (featured):** bpfdoor-lab (BPF-based Linux backdoor, simulator + detection scripts), seh-overflow-lab (SEH overwrite step by step in x32dbg), type-confusion-lab, sqli-xss-parser-boundary-lab, plus CVE write-ups on my blog, each paired with a YouTube walkthrough
 - **Defensive tooling:** aegis-cortex (multi-source log correlation, IOC matching, ATT&CK mapping), optical-qr-transfer (air-gapped file transfer experiment)
 - **Labs:** webhacking-bible-lab (live), VulnBoard, sql-injection-lab, api-hacking-notes, dreamhack
-- **Course material:** a 17-part pen-and-paper cryptography series (hashing, MAC, block ciphers, RSA, signatures, TLS, zero-knowledge proofs), each with a guide, an auto-graded worksheet and a notebook
+- **Course material:** a 17-part pen-and-paper cryptography series (hashing, MAC, block ciphers, RSA, signatures, TLS, zero-knowledge proofs), each with a guide, an auto-graded worksheet and a notebook, plus an interactive SHA-256 tracer
 - **Handwritten notes:** docker-notes, k8s-notes, info-sec-memo (82 pages), PortSwigger write-ups with annotated screenshots
 - **Shipping:** 10+ mobile apps, several live web apps on Railway, GitHub Actions pipelines
 
