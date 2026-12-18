@@ -197,33 +197,7 @@
 
 ### 기초 · 연습
 
-<details>
-<summary>파이썬 · 백엔드 · 자료구조 (펼쳐 보기)</summary>
-
 - 2026.06 : [python-data-structures](https://github.com/JimProKing/python-data-structures) : 학부 교과서 방식의 자료구조 구현 + 복잡도 + 테스트
-- 2026.06 : [pinkmiya](https://github.com/JimProKing/pinkmiya) : 바이브 코딩 시연용 Flask 쇼핑몰 데모
-- 2026.05 : [data_structure](https://github.com/JimProKing/data_structure) : 자료구조 · 알고리즘 챕터별 구현
-- 2026.02 : [Cording_Test](https://github.com/JimProKing/Cording_Test) : 코딩테스트 유형별 풀이 (그리디 · 탐색 · 정수론)
-- 2026.02 : [three-dimensional_figure](https://github.com/JimProKing/three-dimensional_figure) : Plotly 입체도형 시각화
-- 2026.01 : [Event_Planner_with_fastapi](https://github.com/JimProKing/Event_Planner_with_fastapi) : FastAPI + SQLModel 이벤트 플래너
-- 2026.01 : [Simple_Sleep_tracking](https://github.com/JimProKing/Simple_Sleep_tracking) : FastAPI + Supabase 수면 기록 앱
-- 2025.12 : [FastAPI_PY_PRA](https://github.com/JimProKing/FastAPI_PY_PRA) : 《파이썬 FastAPI 개발 입문》 실습 + Docker 이미지
-- 2025.12 : [FastAPI_Real](https://github.com/JimProKing/FastAPI_Real) : FastAPI 단계별 학습 계획 (LV1–LV5)
-- 2025.12 : [Web_Crawling](https://github.com/JimProKing/Web_Crawling) : Playwright로 쇼핑 트렌드 수집 → 워드 리포트 자동 생성
-- 2025.12 : [market_capitalization_analysis](https://github.com/JimProKing/market_capitalization_analysis) : 네이버 증권 시가총액 수집 · 분석
-- 2025.12 : [Naver_Shopping_Related_Keyword](https://github.com/JimProKing/Naver_Shopping_Related_Keyword) : 네이버 쇼핑 검색 API로 연관 키워드 수집
-- 2025.12 : [OCR_Pra](https://github.com/JimProKing/OCR_Pra) : EasyOCR 문자 인식 + Streamlit 번역 웹앱
-- 2025.12 : [QR_Python](https://github.com/JimProKing/QR_Python) : vCard 명함 QR에 사진 넣기
-- 2025.12 : [image_collage_py](https://github.com/JimProKing/image_collage_py) : 사진 40장 콜라주 + 한글 워터마크
-- 2025.12 : [Card_Log_Practice](https://github.com/JimProKing/Card_Log_Practice) : 카드 명세서 통합 · 월별 지출 시각화
-- 2025.12 : [XRPL_Basic_Web](https://github.com/JimProKing/XRPL_Basic_Web) : XRPL 지갑 조회 웹 (보관)
-- 2025.11 : [Example_of_Visualizing_Data](https://github.com/JimProKing/Example_of_Visualizing_Data) : 폴더 크기 데이터 막대그래프 시각화
-- 2025.11 : [Measuring-folder-size-Program_Python](https://github.com/JimProKing/Measuring-folder-size-Program_Python) : pathlib 재귀 디렉터리 용량 분석기
-- 2025.10 : [XRP-Pra](https://github.com/JimProKing/XRP-Pra) : XRPL 첫 실습 노트북 (보관)
-- 2023.03 : [Django_first](https://github.com/JimProKing/Django_first) : Django 튜토리얼(polls)과 크롤링 모듈
-- 예    정 : [Python_AllInOne](https://github.com/JimProKing/Python_AllInOne) · [React_With_TS](https://github.com/JimProKing/React_With_TS) · [streamlit_Pra](https://github.com/JimProKing/streamlit_Pra) : 연습용 빈 저장소
-
-</details>
 
 ### 연락처
 
