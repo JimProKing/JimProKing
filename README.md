@@ -2,44 +2,32 @@
 
 현재 국가기관 전산직으로 업무 시스템의 요구분석 · 유지보수 · 테스트를 맡고 있다. 실무와 병행해 **취약점 분석**(리눅스 백도어 · 메모리 취약점 · 웹 파서 경계 · CVE)을 파고들며, 분석한 것을 **재현 랩 · 블로그 분석 글 · 영상 강의** 세 갈래로 공개하고 있다. 정보보안기사 · 정보처리기사를 보유하고 있으며, Anthropic Claude Cyber Verification Program(CVP) 승인을 받았다.
 
-화학공학을 전공하고 공정 엔지니어로 일하다 현장 반복 작업을 줄이는 자동화 프로그램을 만들며 개발을 시작했다. 이후 1인 사업자(짐앱)로 교육 · 자격 대비 앱 10여 개를 기획부터 App Store / Google Play 출시 · 판매까지 혼자 운영했고, 출시한 앱이 해킹 피해를 입은 것을 계기로 보안으로 방향을 틀었다. 모든 공부는 종이에 먼저 손으로 정리하고, 원본 필기를 그대로 저장소에 올린다. 최근에는 같은 방식으로 **딥러닝**을 공부해, 책 한 권을 코드에서 바로 찾아 쓰는 사전으로 다시 엮었다.
+화학공학을 전공하고 공정 엔지니어로 일하다 현장 반복 작업을 줄이는 자동화 프로그램을 만들며 개발을 시작했다. 이후 1인 사업자(짐앱)로 교육 · 자격 대비 앱 10여 개를 기획부터 App Store / Google Play 출시 · 판매까지 혼자 운영했고, 출시한 앱이 해킹 피해를 입은 것을 계기로 보안으로 방향을 틀었다. 모든 공부는 종이에 먼저 손으로 정리하고, 원본 필기를 그대로 저장소에 올린다. 최근에는 같은 방식으로 **딥러닝**과 **암호학**을 공부해, 책 한 권씩을 코드에서 바로 찾아 쓰는 사전으로 다시 엮었다.
 
+[![Crypto Badge](https://img.shields.io/badge/NEW-암호학_객체_사전-2F9E7A?style=flat-square&logo=letsencrypt&logoColor=white)](https://jimproking.github.io/crypto-object-dictionary/)
 [![Deep Learning Badge](https://img.shields.io/badge/NEW-딥러닝_객체_사전-7C3AED?style=flat-square&logo=keras&logoColor=white)](https://jimproking.github.io/deep-learning-object-dictionary/)
 [![Blog Badge](https://img.shields.io/badge/Blog-디지털서당_취약점분석-black?style=flat-square&logo=tistory&logoColor=white)](https://jimmy1592.tistory.com/m/category/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88/%EC%B7%A8%EC%95%BD%EC%A0%90%EB%B6%84%EC%84%9D)
 [![YouTube Badge](https://img.shields.io/badge/YouTube-디지털서당-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@%EB%94%94%EC%A7%80%ED%84%B8%EC%84%9C%EB%8B%B9-666)
 [![Email Badge](https://img.shields.io/badge/Email-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:caramel2516@naver.com)
 [![KakaoTalk Badge](https://img.shields.io/badge/KakaoTalk-caramel112-FFCD00?style=flat-square&logo=kakaotalk&logoColor=black)](#연락처)
 
-### 딥러닝 객체 사전 · 최신작
+### 객체 사전 · 최신작
 
-> 딥러닝 책 한 권을 장(章) 순서가 아니라 **코드에서 만나는 이름 그대로**, **객체 40개 · 모듈 320개**로 다시 엮었다.
-
-<a href="https://jimproking.github.io/deep-learning-object-dictionary/"><img src="https://raw.githubusercontent.com/JimProKing/deep-learning-object-dictionary/main/docs/img/hero.png" alt="딥러닝 객체 사전" width="100%"></a>
-
-<p align="center">
-  <b><a href="https://jimproking.github.io/deep-learning-object-dictionary/">바로 보기</a></b> ·
-  <a href="https://github.com/JimProKing/deep-learning-object-dictionary">GitHub</a> ·
-  <a href="https://jimmy1592.tistory.com/101">소개 글</a>
-</p>
-
-- **모듈 하나 = 개념 하나 = 화면 한 장.** 제목이 곧 결론이고, 모든 모듈이 `제목(결론) → 핵심 한 줄 → 암산되는 숫자 예시 → 코드 줄별 해설 → 착각 주의` 순서로 같다
-- **설명 대신 숫자.** 브로드캐스팅은 두 줄, 합성곱은 4×4 격자, 어텐션은 `점곱 → softmax → 가중합` 숫자 세 줄로 따라간다
-- **노트 · 마인드맵 · 실습설명서.** 손필기 61장에서 개념으로, 개념에서 코드로 넘어가고, 객체마다 먼저 알아야 할 것과 다음에 열리는 것을 선으로 잇는다
-- **범위.** 텐서의 대괄호 세는 법부터 CNN · RNN · 트랜스포머 · LoRA/RAG · VAE · 디퓨전까지. 순수 HTML · CSS · JS로 만들어 설치나 로그인 없이 열린다
+> 책 한 권을 장(章) 순서가 아니라 **코드에서 만나는 이름 그대로** 객체 단위로 다시 엮었다. 모든 모듈이 `제목(결론) → 핵심 한 줄 → 숫자 예시 → 코드 줄별 해설 → 착각 주의` 순서이고, 순수 HTML · CSS · JS라 설치 없이 열린다.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/JimProKing/deep-learning-object-dictionary/main/docs/img/f4.png" alt="shape (256, 256, 3)" width="100%">
-      <br><sub><b>shape</b> · 256×256 숫자판 3장</sub>
+    <td width="50%" valign="top">
+      <a href="https://jimproking.github.io/crypto-object-dictionary/"><img src="https://raw.githubusercontent.com/JimProKing/crypto-object-dictionary/main/docs/img/hero.png" alt="암호학 객체 사전" width="100%"></a>
+      <br><b><a href="https://jimproking.github.io/crypto-object-dictionary/">암호학 객체 사전</a></b> · 객체 26개 · 모듈 181개 <sub><b>NEW</b></sub>
+      <br><sub>《리얼월드 암호학》을 만들고 → 깨고 → 고친다. SHA-256은 8비트로, RSA는 n = 33으로 줄여 손으로 계산하고, 논스 재사용 · 길이 확장 · CBC 비트 뒤집기 등 16가지 공격을 직접 해 본다. 코드는 푸시마다 CI가 실제로 실행하고 RFC 테스트 벡터를 재현한다</sub>
+      <br><sub><a href="https://jimproking.github.io/crypto-object-dictionary/">바로 보기</a> · <a href="https://github.com/JimProKing/crypto-object-dictionary">GitHub</a></sub>
     </td>
-    <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/JimProKing/deep-learning-object-dictionary/main/docs/img/f2.png" alt="합성곱" width="100%">
-      <br><sub><b>합성곱</b> · 창을 밀며 곱해서 더하기</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/JimProKing/deep-learning-object-dictionary/main/docs/img/f3.png" alt="어텐션" width="100%">
-      <br><sub><b>어텐션</b> · 수식 없이 숫자 세 줄</sub>
+    <td width="50%" valign="top">
+      <a href="https://jimproking.github.io/deep-learning-object-dictionary/"><img src="https://raw.githubusercontent.com/JimProKing/deep-learning-object-dictionary/main/docs/img/hero.png" alt="딥러닝 객체 사전" width="100%"></a>
+      <br><b><a href="https://jimproking.github.io/deep-learning-object-dictionary/">딥러닝 객체 사전</a></b> · 객체 40개 · 모듈 320개
+      <br><sub>케라스 딥러닝 책 한 권을 설명 대신 암산되는 숫자로. 브로드캐스팅은 두 줄, 합성곱은 4×4 격자, 어텐션은 숫자 세 줄. 손필기 61장 · 마인드맵 · 실습설명서로 텐서부터 트랜스포머 · LoRA · 디퓨전까지</sub>
+      <br><sub><a href="https://jimproking.github.io/deep-learning-object-dictionary/">바로 보기</a> · <a href="https://github.com/JimProKing/deep-learning-object-dictionary">GitHub</a> · <a href="https://jimmy1592.tistory.com/101">소개 글</a></sub>
     </td>
   </tr>
 </table>
@@ -114,6 +102,7 @@
 - [01 해시](https://github.com/JimProKing/hashing_basics_study) · [02 MAC · HMAC](https://github.com/JimProKing/hmac_and_mac_study) · [03 대칭 암호화](https://github.com/JimProKing/symmetric_encryption_study) · [04 DH · RSA](https://github.com/JimProKing/asymmetric_encryption_study) · [05 비밀번호 해시](https://github.com/JimProKing/password_hashing_study) · [06 AEAD](https://github.com/JimProKing/authenticated_encryption_study)
 - [07 하이브리드 암호화](https://github.com/JimProKing/hybrid_encryption_study) · [08 디지털 서명](https://github.com/JimProKing/digital_signatures_study) · [09 영지식 증명 · 슈노어](https://github.com/JimProKing/schnorr_zkp_study) · [10 난수 · 키 파생](https://github.com/JimProKing/randomness_and_kdf_study) · [11 비밀 분산](https://github.com/JimProKing/secret_sharing_study) · [12 TLS · 래칫](https://github.com/JimProKing/tls_and_ratchet_study)
 - [13 OTP](https://github.com/JimProKing/otp_and_auth_study) · [14 머클 트리 · 작업 증명](https://github.com/JimProKing/merkle_and_pow_study) · [15 사이드채널](https://github.com/JimProKing/side_channel_study) · [16 해시 기반 서명](https://github.com/JimProKing/hash_based_signature_study) · [17 동형 암호](https://github.com/JimProKing/homomorphic_study)
+- 한데 엮은 사전 : [암호학 객체 사전](https://jimproking.github.io/crypto-object-dictionary/) : 17부작을 코드에서 만나는 객체 26개 · 모듈 181개로 다시 엮고, 실습지 공정 그림을 객체마다 붙였다
 - 번외 : [sha256](https://github.com/JimProKing/sha256) : `"CAT"`의 패딩 → 메시지 스케줄 → 64라운드 → 최종 해시까지 모든 중간값을 손계산하고, 아무 문자열이나 넣어 단계별로 다시 돌려 보는 페이지 ([직접 넣어 보기](https://jimproking.github.io/sha256/blog.html))
 
 ### 학습 기록 · 손필기
