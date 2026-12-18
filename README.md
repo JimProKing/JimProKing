@@ -52,8 +52,9 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://www.youtube.com/watch?v=zB_IhpnO8E4"><img src="https://img.youtube.com/vi/zB_IhpnO8E4/hqdefault.jpg" alt="BPFDoor 탐지 실습 영상" width="100%"></a>
-      <br><b><a href="https://github.com/JimProKing/bpfdoor-lab">bpfdoor-lab</a> · 포트를 열지 않는 리눅스 백도어</b>
+      <br><b>bpfdoor-lab 🔒 · 포트를 열지 않는 리눅스 백도어</b>
       <br><sub>2025 SKT 침해에 쓰인 BPFDoor를 무해한 시뮬레이터로 재현하고, 소켓 · 바이너리 · 프로세스 점검 스크립트로 탐지 (Docker)</sub>
+      <br><sub>※ 레포는 private이며, 간단한 시연과 설명만 블로그 · 유튜브에 공개</sub>
       <br><sub><a href="https://jimmy1592.tistory.com/97">블로그 분석</a> · <a href="https://www.youtube.com/watch?v=zB_IhpnO8E4">영상</a></sub>
     </td>
     <td width="50%" valign="top">
@@ -241,7 +242,7 @@
 Chemical engineering → plant process engineer → indie developer (10+ Flutter apps shipped to the App Store and Google Play) → IT engineer at a national institution. I hold the Korean *Information Security Engineer* certification, am approved under Anthropic's Claude Cyber Verification Program (CVP), and I publish what I study as vulnerable labs, detection tooling and hands-on course material.
 
 - **Deep Learning Object Dictionary (new):** a deep learning textbook rebuilt as 40 objects and 320 one-screen modules, named after what you meet in code (`Conv2D`, `MultiHeadAttention`), each with a hand-checkable numeric example and line-by-line code notes ([live](https://jimproking.github.io/deep-learning-object-dictionary/))
-- **Vulnerability analysis (featured):** bpfdoor-lab (BPF-based Linux backdoor, simulator + detection scripts), seh-overflow-lab (SEH overwrite step by step in x32dbg), type-confusion-lab, sqli-xss-parser-boundary-lab, plus CVE write-ups on my blog, each paired with a YouTube walkthrough
+- **Vulnerability analysis (featured):** bpfdoor-lab (BPF-based Linux backdoor, simulator + detection scripts; private repo, with a short demo and write-up on my blog and YouTube), seh-overflow-lab (SEH overwrite step by step in x32dbg), type-confusion-lab, sqli-xss-parser-boundary-lab, plus CVE write-ups on my blog, each paired with a YouTube walkthrough
 - **Defensive tooling:** aegis-cortex (multi-source log correlation, IOC matching, ATT&CK mapping), optical-qr-transfer (air-gapped file transfer experiment)
 - **Labs:** webhacking-bible-lab (live), VulnBoard, sql-injection-lab, api-hacking-notes, dreamhack
 - **Course material:** a 17-part pen-and-paper cryptography series (hashing, MAC, block ciphers, RSA, signatures, TLS, zero-knowledge proofs), each with a guide, an auto-graded worksheet and a notebook, plus an interactive SHA-256 tracer
